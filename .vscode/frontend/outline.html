@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <h1>Mountain Plant Health Detector</h1>
+        <form id="plantForm">
+            <label for="plantImage">Upload Plant Photo</label>
+            <input type="file" id="plantImage" accept="image/*" required>
+            <button type="submit">Check Plant Health</button>
+        </form>
+        <div class="result" id="result" style="display:none;">
+            <h2>Plant Health Status</h2>
+            <p id="status"></p>
+            <h3>Life History</h3>
+            <p id="lifeHistory"></p>
+            <h3>Needs</h3>
+            <ul id="needs"></ul>
+            <h3>Where to Get What It Needs</h3>
+            <ul id="whereToGet"></ul>
+        </div>
+    </div>
+    <script src="frontend/script.js"></script>
+</body>
+</html>
